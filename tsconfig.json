@@ -9,8 +9,28 @@
     "noImplicitReturns": true,
     "module": "commonjs",
     "moduleResolution": "node",
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+    
+    // Performance optimizations
+    "incremental": true,
+    "tsBuildInfoFile": ".tsbuildinfo",
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    
+    // Path mapping for better imports
+    "paths": {
+      "@/*": ["./*"]
+    }
   },
-  "exclude": ["node_modules"],
-  "include": ["**/*.ts"]
+  "exclude": [
+    "node_modules",
+    "dist",
+    "coverage",
+    "media-optimized",
+    "*.log"
+  ],
+  "include": ["**/*.ts"],
+  
+  // TypeScript project references for better performance
+  "references": []
 }
