@@ -7,3 +7,23 @@ yarn-error.log*
 *.swp
 *.swo
 tmp
+
+# Performance optimization artifacts
+dist/
+media-optimized/
+.jest-cache/
+.tsbuildinfo
+performance.log
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+Thumbs.db
+ehthumbs.dbswo
+tmp
