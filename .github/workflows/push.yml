@@ -4,9 +4,13 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-      - uses: Codecademy/run-on-yarn@v1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          command: ${{ matrix.command }}
+          node-version-file: ".nvmrc"
+          cache: "yarn"
+      - run: yarn install --frozen-lockfile
+      - run: yarn ${{ matrix.command }}
 
     strategy:
       fail-fast: false

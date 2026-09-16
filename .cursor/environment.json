@@ -1,0 +1,4 @@
+{
+  "name": "Codecademy Docs",
+  "install": "export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm install; nvm alias default \"$(cat .nvmrc)\"; npm install -g yarn@1.22.22; hash -r; yarn install --frozen-lockfile"
+}
